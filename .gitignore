@@ -1,0 +1,19 @@
+# Ignore build folders
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+
+# Ignore user-specific files
+*.user
+*.suo
+*.vsidx
+
+# Don’t ignore source code and solution files
+!*.cpp
+!*.h
+!*.hpp
+!*.sln
+!*.vcxproj
+!*.vcxproj.filters
