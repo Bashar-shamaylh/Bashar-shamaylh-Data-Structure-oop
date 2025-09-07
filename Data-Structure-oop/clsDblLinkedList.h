@@ -79,10 +79,12 @@ public:
 		Node* nodeToAdd = new Node();
 		nodeToAdd->value = value;
 		nodeToAdd->Next = NULL;
-		if (IsListEmpty())
+		nodeToAdd->Prev = NULL;
+		if (head==NULL)
 		{
 			head = nodeToAdd;
 			head->Prev = NULL;
+			_Size++;
 			return;
 		}
 		Node* current = head;
@@ -213,7 +215,7 @@ public:
 		else
 		{
 			InserAfter(node, value);
-			return false ;
+			return true ;
 		}
 	}
 };
